@@ -1,0 +1,97 @@
+/* src/pages/MovieDetails/index.css */
+.movie-details-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.movie-header {
+  display: flex;
+  gap: 3rem;
+  padding: 2rem;
+  background-color: #1f1f1f;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+.movie-header img {
+  border-radius: 8px;
+  width: 300px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.movie-header .movie-info {
+  display: block;
+  padding: 0;
+}
+
+.movie-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.movie-header p {
+  color: #ccc;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.movie-header h3 {
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.cast-section {
+  padding: 2rem 0;
+}
+
+.cast-section h2 {
+  border-left: 4px solid #e50914;
+  padding-left: 10px;
+  margin-bottom: 2rem;
+}
+
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1.5rem;
+}
+
+.cast-card {
+  background-color: #1f1f1f;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 1rem;
+}
+
+.cast-card img {
+  width: 100%;
+  height: 225px;
+  object-fit: cover;
+}
+
+.cast-card .no-image {
+  width: 100%;
+  height: 225px;
+  background-color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #666;
+}
+
+.cast-card p {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  padding: 0 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .movie-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
